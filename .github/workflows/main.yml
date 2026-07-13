@@ -9,7 +9,7 @@ jobs:
 
    steps:
     - name: Check repository
-      uses: actions/checkout@4
+      uses: actions/checkout@v4
 
     - name: Read app.txt file
       run: cat app.txt
