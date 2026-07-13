@@ -1,0 +1,15 @@
+name: Read File manually
+
+on: 
+  workflow_dispatch:
+
+jobs:
+ read-file:
+   runs-on: ubuntu-latest
+
+   steps:
+    - name: Check repository
+      uses: actions/checkout@4
+
+    - name: Read app.txt file
+      run: cat app.txt
